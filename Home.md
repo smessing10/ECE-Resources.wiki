@@ -7,6 +7,7 @@ https://www.analog.com/en/education.html
 
 https://www.powerelectronicsnews.com/
 https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/
+https://ocw.mit.edu/
 
 Youtube Channels
 https://www.youtube.com/@KeysightLabs
