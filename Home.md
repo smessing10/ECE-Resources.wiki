@@ -6,7 +6,7 @@ https://www.analog.com/en/education/education-library/tutorials/signals-and-syst
 https://www.analog.com/en/education.html
 
 https://www.powerelectronicsnews.com/
-https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/
+\nhttps://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/
 https://ocw.mit.edu/
 https://oyc.yale.edu/
 https://online.stanford.edu/free-courses
