@@ -6,15 +6,25 @@ https://www.analog.com/en/education/education-library/tutorials/signals-and-syst
 https://www.analog.com/en/education.html
 
 https://www.powerelectronicsnews.com/
-\nhttps://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/
+
+https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/
+
 https://ocw.mit.edu/
+
 https://oyc.yale.edu/
+
 https://online.stanford.edu/free-courses
+
 https://pll.harvard.edu/catalog/free
+
 https://www.edx.org/school/princetonx?irclickid=2XfwB5xi%3AzjXWFcwDaxVFRXHUkAViIyH2y76W00&utm_source=affiliate&utm_medium=Business%20Insider.&utm_campaign=Online%20Tracking%20Link_&utm_content=ONLINE_TRACKING_LINK&irgwc=1
+
 https://oli.cmu.edu/
+
 https://open.uci.edu/
+
 https://pe.gatech.edu/massive-open-online-courses
+
 https://www.edx.org/school/michiganstateuniversity
 
 https://fet.engin.umich.edu/
