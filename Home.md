@@ -1,4 +1,4 @@
-Welcome to the ECE-Resources wiki!
+Welcome to the ECE Resources wiki!
 
 https://www.analog.com/en/education/education-library/tutorials/analog-electronics.html
 https://www.analog.com/en/education/education-library/tutorials/mixed-signal-electronics-systems.html
