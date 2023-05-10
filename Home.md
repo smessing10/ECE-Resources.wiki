@@ -1,5 +1,7 @@
 Welcome to the ECE Resources wiki!  
 
+https://www.uhs-hardware.com/products/soic8-small-test-clip-for-reflashing-blue-xtool?variant=29057660518467/?utm_source=surfaces&utm_medium=freelistings&dfw_tracker=93526-XTL-SOIC8-CLIP&gad=1&gclid=CjwKCAjwge2iBhBBEiwAfXDBRyXKBGrFc8yGcByTR3Ua-cnMwYixVMCO8_7kedEBbRP_8cnWXPFLNxoC6T4QAvD_BwE
+
 https://www.mathworks.com/videos.html  
 
 https://www.analog.com/en/education/education-library/tutorials/analog-electronics.html
